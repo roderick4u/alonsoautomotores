@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Coolvetica"; src: url("/fonts/coolvetica.otf") format("opentype"); font-display: swap; }
+:root { --red: #e4161c; --black: #030303; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--black); color: #fff; font-family: Arial, Helvetica, sans-serif; }
+.font-display { font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; letter-spacing: .04em; }
+.font-title { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: -.045em; }
+.font-location { font-family: Georgia, "Times New Roman", serif; font-style: italic; letter-spacing: .16em; }
+.font-coolvetica { font-family: "Coolvetica", Arial, sans-serif; letter-spacing: .06em; }
+.action-button { transition: transform .24s cubic-bezier(.22,1,.36,1), box-shadow .24s ease, background-color .24s ease, border-color .24s ease; }
+.action-button:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 28px rgba(228,22,28,.22); }
+.action-button:active { transform: translateY(0) scale(.98); }
+.nav-link { position: relative; display: inline-block; padding: .45rem 0; transition: color .2s ease, transform .2s ease; }
+.nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: .12rem; height: 2px; background: #e4161c; transform: scaleX(0); transform-origin: center; transition: transform .24s ease; }
+.nav-link:hover { color: #e4161c; transform: translateY(-2px); }
+.nav-link:hover::after { transform: scaleX(1); }
+.header-logo { filter: grayscale(1) brightness(2.8); transition: filter .35s ease, transform .35s cubic-bezier(.22,1,.36,1); }
+.header-logo:hover { filter: none; transform: scale(1.04); }
+.grid-pattern { background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 42px 42px; }
+.vehicle-image { transition: transform .5s ease; }
+.vehicle-card:hover .vehicle-image { transform: scale(1.06); }
