@@ -54,13 +54,13 @@ export default function Home() {
             <div className="mt-10 grid gap-5 md:grid-cols-2">
               <Link href="/autos" className="action-button group relative min-h-64 overflow-hidden rounded-2xl border border-[#e4161c]/60 bg-[#e4161c] p-8 hover:bg-[#ba0e14] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <div className="absolute -right-12 -top-16 h-52 w-52 rounded-full border-[28px] border-white/10 transition group-hover:scale-110" />
-                <h3 className="font-title relative mt-16 text-6xl">VEHICULOS</h3>
+                <h3 className="font-title relative mt-16 text-4xl leading-none sm:text-6xl">VEHICULOS</h3>
                 <p className="relative mt-2 text-white/90">SUVs y vehículos para cada día.</p>
                 <span className="relative mt-8 inline-block font-bold text-white">EXPLORAR →</span>
               </Link>
               <Link href="/camiones" className="action-button group relative min-h-64 overflow-hidden rounded-2xl border border-white/15 bg-[#111] p-8 hover:border-[#e4161c] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                 <div className="absolute -bottom-24 -right-5 h-64 w-64 rounded-full border-[34px] border-[#e4161c]/15 transition group-hover:scale-110" />
-                <h3 className="font-title relative mt-16 text-6xl">CAMIONES</h3>
+                <h3 className="font-title relative mt-16 text-4xl leading-none sm:text-6xl">CAMIONES</h3>
                 <p className="relative mt-2 text-white/75">Potencia lista para trabajar.</p>
                 <span className="relative mt-8 inline-block font-bold text-[#e4161c]">EXPLORAR →</span>
               </Link>
