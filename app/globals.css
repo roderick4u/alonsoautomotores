@@ -9,6 +9,13 @@ body { margin: 0; background: var(--black); color: #fff; font-family: Arial, Hel
 .font-title { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: -.045em; }
 .font-location { font-family: Georgia, "Times New Roman", serif; font-style: italic; letter-spacing: .16em; }
 .font-coolvetica { font-family: "Coolvetica", Arial, sans-serif; letter-spacing: .06em; }
+.skip-link { position: fixed; left: 1rem; top: .75rem; z-index: 100; transform: translateY(-160%); border-radius: .5rem; background: #fff; color: #030303; padding: .65rem .9rem; font-size: .85rem; font-weight: 700; transition: transform .2s ease; }
+.skip-link:focus { transform: translateY(0); }
+details > summary::-webkit-details-marker { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
 .action-button { transition: transform .24s cubic-bezier(.22,1,.36,1), box-shadow .24s ease, background-color .24s ease, border-color .24s ease; }
 .action-button:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 28px rgba(228,22,28,.22); }
 .action-button:active { transform: translateY(0) scale(.98); }
