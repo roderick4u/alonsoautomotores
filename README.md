@@ -2,7 +2,8 @@
 
 Sitio web de Alonso Automotores, una playa de venta de vehículos y camiones en Paraguay. Está construido con Next.js, React y Tailwind CSS.
 
-<p><a href="alonsoautomotores.com.py">🔗 LINK OFICIAL</a></p>
+LINK OFICIAL DE LA PAGINA 
+alonsoautomotores.com.py
 ## Requisitos
 
 - Node.js 20.9 o superior
