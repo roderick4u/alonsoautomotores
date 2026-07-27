@@ -56,7 +56,7 @@ npm run build
 npm run start
 ```
 
-El proyecto puede desplegarse directamente en Vercel o en cualquier servidor Node.js compatible con Next.js. El workflow de GitHub Actions ejecuta lint y compilación en cada push y pull request.
+El proyecto puede desplegarse directamente en cualquier servidor Node.js compatible con Next.js. El workflow de GitHub Actions ejecuta lint y compilación en cada push y pull request.
 
 ## Licencia
 
